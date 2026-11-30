@@ -1,0 +1,2 @@
+git config --global user.name "Nivaldo"
+git config --global user.email caua.barretto@edu.senai.br

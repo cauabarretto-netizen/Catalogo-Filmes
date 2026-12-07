@@ -1,0 +1,27 @@
+/* Importação das fontes do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@700;800;900&display=swap');
+
+:root {
+  /* Paleta Principal */
+  --color-blue-dark: #0B1F3A;
+  --color-blue-dark-hover: #14325B;
+  --color-red-dark: #8B1111;
+  --color-red-dark-hover: #A81818;
+  --color-black: #0A0A0C;
+  --color-white: #FFFFFF;
+  --color-gray: #a7a4a4;
+
+  /* Variações de Contraste e Borda */
+  --color-white-soft: rgba(255, 255, 255, 0.85);
+  --color-black-muted: rgba(10, 10, 12, 0.78);
+  --color-row-hover: rgba(11, 31, 58, 0.05);
+  --color-border: rgba(10, 10, 12, 0.16);
+
+  /* Espaçamento e Bordas */
+  --space-xs: 0.4rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.75rem;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+}

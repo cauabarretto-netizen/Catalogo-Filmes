@@ -1,0 +1,134 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  font-family: Cambria, serif;
+  font-size: 25px;
+  text-decoration: none;
+}
+
+
+:root {
+  --azul-escuro: #0B1F3A;
+  --vermelho-escuro: #8B1111;
+  --preto: #0A0A0C;
+  --branco: #FFFFFF;
+}
+
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--branco);
+  color: var(--preto);
+}
+
+header,
+main,
+footer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+
+header {
+  background-color: var(--azul-escuro);
+  color: var(--branco);
+  border-bottom: 4px solid var(--vermelho-escuro);
+}
+
+header h1 {
+  font-size: 34px;
+}
+
+
+main {
+  flex: 1;
+  align-items: stretch;
+  overflow-x: auto;
+}
+
+main > caption,
+table caption {
+  display: block;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--azul-escuro);
+  margin-bottom: 12px;
+}
+
+.tabela-filmes,
+.tabela-lançamento {
+  width: 100%;
+  min-width: 1850px;
+  border-collapse: collapse;
+  margin-bottom: 32px;
+  background-color: var(--branco);
+}
+
+.tabela-filmes thead th,
+.tabela-lançamento thead th {
+  background-color: var(--azul-escuro);
+  color: var(--branco);
+  font-size: 18px;
+  text-align: center;
+  padding: 14px 10px;
+  border-bottom: 3px solid var(--vermelho-escuro);
+}
+
+.tabela-filmes td,
+.tabela-lançamento td {
+  min-width: 170px;
+  max-width: 430px;
+  padding: 14px;
+  text-align: left;
+  vertical-align: middle;
+  font-size: 19px;
+  line-height: 1.5;
+  color: var(--preto);
+  border: 1px solid var(--preto);
+}
+
+.tabela-filmes td img,
+.tabela-lançamento td img {
+  display: block;
+  margin: 0 auto;
+  width: 140px;
+  height: 200px;
+  object-fit: cover;
+  border: 2px solid var(--azul-escuro);
+}
+
+.tabela-filmes td iframe,
+.tabela-lançamento td iframe {
+  display: block;
+  margin: 0 auto;
+  width: 280px;
+  height: 158px;
+  border: 2px solid var(--preto);
+}
+
+.tabela-filmes td audio,
+.tabela-lançamento td audio {
+  display: block;
+  margin: 0 auto;
+  width: 230px;
+  height: 40px;
+}
+
+
+footer {
+  min-height: 70px;
+  background-color: var(--preto);
+  color: var(--branco);
+  border-top: 4px solid var(--vermelho-escuro);
+  font-size: 18px;
+}
